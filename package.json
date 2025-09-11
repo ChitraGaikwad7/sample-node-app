@@ -10,6 +10,14 @@
   "license": "abc",
   "dependencies": {
     "express": "^4.21.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ChitraGaikwad7/sample-node-app.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/ChitraGaikwad7/sample-node-app/issues"
+  },
+  "homepage": "https://github.com/ChitraGaikwad7/sample-node-app#readme"
 }
-
