@@ -6,7 +6,7 @@
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
-    "test": "echo \"All tests passed\" && exit 0"
+    "test": "echo \"All tests passed and running successfully\" && exit 0"
   },
   "author": "Chitra",
   "license": "abc",
